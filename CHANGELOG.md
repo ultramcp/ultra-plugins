@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Adds the Google Antigravity plugin manifest (`.antigravity-plugin/plugin.json`), the root `mcp_config.json` that Antigravity reads, and `clients/antigravity/README.md`. The plugin package version stays 1.0.0.
 - Adds setup packages for Gemini CLI, Amazon Q Developer, and Windsurf / Devin Desktop. The plugin package version stays 1.0.0.
 - Adds a workflow that builds a Gemini CLI release archive with `gemini-extension.json` at the archive root.
 
