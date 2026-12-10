@@ -1,5 +1,7 @@
 # Ultra
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ultramcp-ultra-plugins-a402e5fc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ultramcp-ultra-plugins-a402e5fc)
+
 Ultra connects an AI assistant to a team's workspace at [ultramcp.com](https://www.ultramcp.com). Once someone signs in, the assistant can search team knowledge, use shared skills, and create or find work cards. The same remote server is used from every client.
 
 - Endpoint: `https://www.ultramcp.com/mcp` (streamable HTTP)
