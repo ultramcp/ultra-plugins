@@ -73,6 +73,16 @@ Copy [clients/amazon-q/mcp.json](clients/amazon-q/mcp.json) to `~/.aws/amazonq/m
 
 Merge [clients/devin/mcp_config.json](clients/devin/mcp_config.json) into `~/.config/devin/mcp_config.json`. The endpoint is set as both `serverUrl` and `url`. A Devin plugin in that folder can be installed with `devin plugins install ultramcp/ultra-plugins#clients/devin`. See [clients/devin/README.md](clients/devin/README.md).
 
+### Google Antigravity
+
+The Antigravity manifest is [`.antigravity-plugin/plugin.json`](.antigravity-plugin/plugin.json), and Antigravity reads the MCP server from the root [`mcp_config.json`](mcp_config.json). Before the Antigravity Marketplace lists Ultra, install from this repository:
+
+```text
+agy plugin install https://github.com/ultramcp/ultra-plugins
+```
+
+Or merge `mcp_config.json` into `~/.gemini/config/mcp_config.json`. Ultra uses OAuth through dynamic client registration on every Antigravity surface, including Remote Agents. Marketplace submission goes through the Antigravity partner intake form. See [clients/antigravity/README.md](clients/antigravity/README.md).
+
 ### Other Agent Plugins clients
 
 Clients that implement [Agent Plugins](https://agent-plugins.org/) load the repository root: `plugin.json`, `skills/`, and `mcp.json`. The server name is `ultra`.
@@ -87,6 +97,8 @@ Leave tokens out of `mcp.json`, `.mcp.json`, `.vscode/mcp.json`, and the client 
 
 ```text
 .
+├── .antigravity-plugin/plugin.json  Google Antigravity manifest
+├── mcp_config.json                  Google Antigravity MCP config (same endpoint)
 ├── plugin.json                      Agent Plugins manifest
 ├── mcp.json                         Shared MCP config (Agent Plugins)
 ├── .mcp.json                        Same config, for Claude Code
@@ -100,6 +112,7 @@ Leave tokens out of `mcp.json`, `.mcp.json`, `.vscode/mcp.json`, and the client 
 ├── clients/gemini/                  Gemini CLI extension and setup
 ├── clients/amazon-q/                Amazon Q Developer mcp.json and setup
 ├── clients/devin/                   Windsurf / Devin Desktop config and setup
+├── clients/antigravity/             Google Antigravity setup and Marketplace notes
 ├── .github/workflows/gemini-extension-archive.yml
 ├── README.md
 ├── LICENSE
